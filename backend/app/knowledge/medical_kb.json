@@ -1,0 +1,176 @@
+{
+  "version": "2026-12",
+  "note": "Short plain-language summaries written for this project and paraphrased from the cited organisations. Each entry links to the original page. This is general education, not medical advice.",
+  "entries": [
+    {
+      "id": "blood_pressure",
+      "features": [
+        "trestbps"
+      ],
+      "title": "Blood pressure",
+      "summary": "Blood pressure is the force of blood against the walls of your arteries. The top number (systolic) is the pressure while the heart beats. The American Heart Association lists normal as below 120/80 mm Hg, elevated as 120 to 129 over less than 80, stage 1 high blood pressure as 130 to 139 or 80 to 89, and stage 2 as 140/90 or higher. A reading above 180/120 is called severe hypertension, and with symptoms such as chest pain it is an emergency. One reading does not make a diagnosis: clinicians look at repeated measurements.",
+      "source": {
+        "publisher": "American Heart Association",
+        "title": "Understanding blood pressure readings",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings",
+        "url_checked": true
+      }
+    },
+    {
+      "id": "cholesterol",
+      "features": [
+        "chol"
+      ],
+      "title": "Cholesterol",
+      "summary": "Cholesterol is a waxy substance in the blood. Too much of some types can build up in artery walls. MedlinePlus gives a total cholesterol below 200 mg/dl as healthy for adults. Doctors also look at LDL, HDL and triglycerides, and at overall risk, so a total cholesterol number on its own is only part of the picture.",
+      "source": {
+        "publisher": "MedlinePlus (U.S. National Library of Medicine)",
+        "title": "Cholesterol levels: what you need to know",
+        "url": "https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html",
+        "url_checked": true
+      }
+    },
+    {
+      "id": "fasting_blood_sugar",
+      "features": [
+        "fbs"
+      ],
+      "title": "Fasting blood sugar",
+      "summary": "Fasting blood sugar is measured after at least 8 hours without food. The CDC lists 99 mg/dl or below as normal, 100 to 125 mg/dl as prediabetes, and 126 mg/dl or above as diabetes (confirmed by repeat testing). High blood sugar over time can damage blood vessels, which is why diabetes is a heart disease risk factor.",
+      "source": {
+        "publisher": "Centers for Disease Control and Prevention",
+        "title": "Diabetes tests",
+        "url": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+        "url_checked": true
+      }
+    },
+    {
+      "id": "resting_ecg",
+      "features": [
+        "restecg"
+      ],
+      "title": "Resting electrocardiogram (ECG)",
+      "summary": "An ECG records the electrical activity of the heart through small sensors on the skin. It can show the heart rhythm and signs such as ST or T wave changes, or a thickened left ventricle (left ventricular hypertrophy). A resting ECG can be normal even when heart disease is present, and an abnormal one does not always mean disease, so doctors read it together with symptoms and other tests.",
+      "source": {
+        "publisher": "National Heart, Lung, and Blood Institute",
+        "title": "Electrocardiogram",
+        "url": "https://www.nhlbi.nih.gov/health/electrocardiogram",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "exercise_stress_test",
+      "features": [
+        "thalach",
+        "oldpeak",
+        "slope",
+        "exang"
+      ],
+      "title": "Exercise stress test, heart rate and ST changes",
+      "summary": "An exercise stress test records the ECG, heart rate and blood pressure while you walk on a treadmill or ride a bike. It shows how the heart responds to effort. Doctors look at the maximum heart rate reached, whether chest pain appears, and whether the ST segment on the ECG drops (ST depression) or changes slope. These findings are interpreted together, along with your history, not one at a time.",
+      "source": {
+        "publisher": "National Heart, Lung, and Blood Institute",
+        "title": "Stress testing",
+        "url": "https://www.nhlbi.nih.gov/health/stress-testing",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "max_heart_rate",
+      "features": [
+        "thalach",
+        "age"
+      ],
+      "title": "Maximum heart rate and age",
+      "summary": "A widely used rule of thumb estimates a person's maximum heart rate as 220 minus their age in years. It is an average, and individual maximums vary, so it is a rough guide only. Medicines such as beta blockers can lower the heart rate reached during exercise.",
+      "source": {
+        "publisher": "American Heart Association",
+        "title": "Target heart rates chart",
+        "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "angina",
+      "features": [
+        "cp",
+        "exang"
+      ],
+      "title": "Chest pain and angina",
+      "summary": "Angina is chest pain or pressure that happens when the heart muscle does not get enough blood flow. Typical angina is brought on by physical effort or stress and eases with rest. Chest pain can also come from other causes such as muscles, the stomach or the lungs, so the pattern of symptoms matters. Chest pain should always be taken seriously and discussed with a healthcare professional.",
+      "source": {
+        "publisher": "National Heart, Lung, and Blood Institute",
+        "title": "Angina",
+        "url": "https://www.nhlbi.nih.gov/health/angina",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "coronary_angiography",
+      "features": [
+        "ca"
+      ],
+      "title": "Major vessels seen on fluoroscopy",
+      "summary": "In coronary angiography a dye is injected and X-ray imaging (fluoroscopy) shows blood flow through the heart's arteries. In this dataset, the number of major vessels that were coloured (0 to 3) is recorded. Narrowing or blockage of these arteries is the hallmark of coronary artery disease. This test is done in hospital, so it is rarely available when someone first checks their risk.",
+      "source": {
+        "publisher": "National Heart, Lung, and Blood Institute",
+        "title": "Coronary angiography",
+        "url": "https://www.nhlbi.nih.gov/health/coronary-angiography",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "thallium_scan",
+      "features": [
+        "thal"
+      ],
+      "title": "Thallium (nuclear) stress test",
+      "summary": "In the dataset, the variable named thal comes from a thallium scan, which uses a small amount of radioactive tracer to show blood flow to the heart muscle at rest and during stress. A fixed defect means an area that stays poorly supplied at rest and under stress. A reversible defect means reduced flow that appears only under stress. Despite the name, the variable is not about the blood disorder thalassemia.",
+      "source": {
+        "publisher": "National Heart, Lung, and Blood Institute",
+        "title": "Nuclear heart scan",
+        "url": "https://www.nhlbi.nih.gov/health/nuclear-heart-scan",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "age_sex_risk",
+      "features": [
+        "age",
+        "sex"
+      ],
+      "title": "Age, sex and heart disease risk",
+      "summary": "The chance of developing heart disease rises with age. Men tend to develop heart disease earlier in life than women, and in women the risk rises after menopause. Other risk factors include high blood pressure, high cholesterol, diabetes, smoking, being overweight, low physical activity and family history. Many of these can be changed with medical guidance and lifestyle support.",
+      "source": {
+        "publisher": "Centers for Disease Control and Prevention",
+        "title": "Heart disease risk factors",
+        "url": "https://www.cdc.gov/heart-disease/risk-factors/index.html",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "heart_disease_overview",
+      "features": [],
+      "title": "About heart disease",
+      "summary": "Heart disease is a group of conditions that affect the heart. The most common type, coronary artery disease, happens when plaque narrows the arteries that supply the heart muscle. It is a leading cause of death worldwide, yet many cases are preventable. Regular check-ups, blood pressure and cholesterol control, not smoking, healthy eating and physical activity all lower risk.",
+      "source": {
+        "publisher": "Centers for Disease Control and Prevention",
+        "title": "About heart disease",
+        "url": "https://www.cdc.gov/heart-disease/about/index.html",
+        "url_checked": false
+      }
+    },
+    {
+      "id": "emergency_signs",
+      "features": [],
+      "title": "Warning signs that need emergency care",
+      "summary": "Common heart attack warning signs include chest pressure, pain or squeezing, pain spreading to the arm, back, neck or jaw, shortness of breath, cold sweat, nausea and light-headedness. If you or someone else has these signs, call your local emergency number straight away instead of using any online tool.",
+      "source": {
+        "publisher": "American Heart Association",
+        "title": "Warning signs of a heart attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+        "url_checked": false
+      }
+    }
+  ]
+}

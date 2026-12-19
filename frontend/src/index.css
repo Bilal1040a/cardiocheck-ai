@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "@fontsource-variable/manrope";
+@import "@fontsource-variable/unbounded";
+
+@theme {
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+  --font-display: "Unbounded Variable", "Manrope Variable", system-ui, sans-serif;
+  --color-ink: #102a43;
+  --color-ink-deep: #0a1b2e;
+  --color-ink-soft: #243b53;
+  --color-brand: #2563eb;
+  --color-brand-dark: #1d4ed8;
+  --color-brand-tint: #e8f0fe;
+  --color-teal: #14b8a6;
+  --color-teal-dark: #0f766e;
+  --color-teal-tint: #e0f7f4;
+  --color-mist: #f5f8fc;
+  --color-line: #dce5f0;
+  --color-slate: #52667a;
+  --color-muted: #7b8ea3;
+  --color-heart: #ff4057;
+  --color-rose: #be123c;
+  --color-rose-tint: #fff1f3;
+  --color-amber: #b45309;
+  --color-amber-tint: #fff4dd;
+  --shadow-card: 0 1px 2px rgb(16 42 67 / 0.05), 0 6px 20px -8px rgb(16 42 67 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(16 42 67 / 0.06), 0 18px 40px -16px rgb(16 42 67 / 0.25);
+  --animate-pulse-dot: pulse-dot 1.6s ease-in-out infinite;
+  @keyframes pulse-dot { 0%,100% { opacity: .35; transform: scale(.85) } 50% { opacity: 1; transform: scale(1.15) } }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-mist font-sans text-ink antialiased; font-feature-settings: "ss01"; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: #bfd4fb; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+
+.ecg-grid {
+  background-image:
+    linear-gradient(rgb(255 64 87 / .5) 1px, transparent 1px), linear-gradient(90deg, rgb(255 64 87 / .5) 1px, transparent 1px),
+    linear-gradient(rgb(255 64 87 / .16) 1px, transparent 1px), linear-gradient(90deg, rgb(255 64 87 / .16) 1px, transparent 1px);
+  background-size: 64px 64px, 64px 64px, 12.8px 12.8px, 12.8px 12.8px;
+}
+.paper-grid {
+  background-image: linear-gradient(rgb(16 42 67 / .05) 1px, transparent 1px), linear-gradient(90deg, rgb(16 42 67 / .05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.recharts-text { font-family: var(--font-sans); }

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+.env
+backend/data/*.db*
+backend/data/.dev_secret
+backend/data/reports/
+e2e/shots/
