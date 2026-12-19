@@ -242,3 +242,30 @@ def test_supabase_jwt_verification(client, monkeypatch):
     expired = jwt.encode({**claims, "exp": int(time.time()) - 5}, "s" * 40, algorithm="HS256")
     assert client.get("/api/me", headers={"Authorization": f"Bearer {expired}"}).status_code == 401
     assert client.get("/api/config").json()["supabase"]["url"] == "https://x.supabase.co"
+
+
+def test_supabase_falls_back_to_remote_check(client, monkeypatch):
+    """If local JWT verification fails (wrong secret, unknown key), Supabase's own /user endpoint decides."""
+    from app import security
+    from app.config import settings
+    monkeypatch.setattr(settings, "supabase_url", "https://x.supabase.co")
+    monkeypatch.setattr(settings, "supabase_anon_key", "anon")
+    monkeypatch.setattr(settings, "supabase_jwt_secret", "wrong-secret-" + "x" * 30)
+    monkeypatch.setenv("AUTH_MODE", "supabase")
+    uid = "22222222-2222-2222-2222-222222222222"
+    good = jwt.encode({"sub": uid, "aud": "authenticated", "exp": int(time.time()) + 600}, "real-secret-" + "y" * 30, algorithm="HS256")
+    seen = {}
+
+    class R:
+        def __init__(self, code, body): self.status_code, self._b, self.text = code, body, ""
+        def json(self): return self._b
+    def fake_get(url, headers=None, timeout=None):
+        seen["url"], seen["headers"] = url, headers
+        if headers["Authorization"] == f"Bearer {good}":
+            return R(200, {"id": uid, "email": "remote@example.com", "user_metadata": {"name": "Remote User"}})
+        return R(401, {})
+    monkeypatch.setattr(security.httpx, "get", fake_get)
+    r = client.get("/api/me", headers={"Authorization": f"Bearer {good}"})
+    assert r.status_code == 200 and r.json()["email"] == "remote@example.com"
+    assert seen["url"] == "https://x.supabase.co/auth/v1/user" and seen["headers"]["apikey"] == "anon"
+    assert client.get("/api/me", headers={"Authorization": "Bearer nonsense"}).status_code == 401
